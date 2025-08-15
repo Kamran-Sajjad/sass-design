@@ -1,0 +1,13 @@
+
+@use "../abstract/variables" as *;
+@use "../abstract/mixin" as *;
+
+.price-section {
+  border: 1px solid $price-section-border-color;
+  padding: 1.62rem 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  margin-bottom: 3.75rem;
+}

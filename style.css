@@ -1,1 +1,576 @@
-/*# sourceMappingURL=style.css.map */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+/* Document
+   ========================================================================== */
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+html {
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/* Sections
+   ========================================================================== */
+/**
+ * Remove the margin in all browsers.
+ */
+body {
+  margin: 0;
+}
+
+/**
+ * Render the `main` element consistently in IE.
+ */
+main {
+  display: block;
+}
+
+/**
+ * Correct the font size and margin on `h1` elements within `section` and
+ * `article` contexts in Chrome, Firefox, and Safari.
+ */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/* Grouping content
+   ========================================================================== */
+/**
+ * 1. Add the correct box sizing in Firefox.
+ * 2. Show the overflow in Edge and IE.
+ */
+hr {
+  box-sizing: content-box; /* 1 */
+  height: 0; /* 1 */
+  overflow: visible; /* 2 */
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+pre {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/* Text-level semantics
+   ========================================================================== */
+/**
+ * Remove the gray background on active links in IE 10.
+ */
+a {
+  background-color: transparent;
+}
+
+/**
+ * 1. Remove the bottom border in Chrome 57-
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ */
+abbr[title] {
+  border-bottom: none; /* 1 */
+  text-decoration: underline; /* 2 */
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted; /* 2 */
+}
+
+/**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+code,
+kbd,
+samp {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/**
+ * Add the correct font size in all browsers.
+ */
+small {
+  font-size: 80%;
+}
+
+/**
+ * Prevent `sub` and `sup` elements from affecting the line height in
+ * all browsers.
+ */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Embedded content
+   ========================================================================== */
+/**
+ * Remove the border on images inside links in IE 10.
+ */
+img {
+  border-style: none;
+}
+
+/* Forms
+   ========================================================================== */
+/**
+ * 1. Change the font styles in all browsers.
+ * 2. Remove the margin in Firefox and Safari.
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  line-height: 1.15; /* 1 */
+  margin: 0; /* 2 */
+}
+
+/**
+ * Show the overflow in IE.
+ * 1. Show the overflow in Edge.
+ */
+button,
+input { /* 1 */
+  overflow: visible;
+}
+
+/**
+ * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * 1. Remove the inheritance of text transform in Firefox.
+ */
+button,
+select { /* 1 */
+  text-transform: none;
+}
+
+/**
+ * Correct the inability to style clickable types in iOS and Safari.
+ */
+/**
+ * Remove the inner border and padding in Firefox.
+ */
+button::-moz-focus-inner,
+[type=button]::-moz-focus-inner,
+[type=reset]::-moz-focus-inner,
+[type=submit]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+/**
+ * Restore the focus styles unset by the previous rule.
+ */
+button:-moz-focusring,
+[type=button]:-moz-focusring,
+[type=reset]:-moz-focusring,
+[type=submit]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+/**
+ * Correct the padding in Firefox.
+ */
+fieldset {
+  padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+ * 1. Correct the text wrapping in Edge and IE.
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * 3. Remove the padding so developers are not caught out when they zero out
+ *    `fieldset` elements in all browsers.
+ */
+legend {
+  box-sizing: border-box; /* 1 */
+  color: inherit; /* 2 */
+  display: table; /* 1 */
+  max-width: 100%; /* 1 */
+  padding: 0; /* 3 */
+  white-space: normal; /* 1 */
+}
+
+/**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+progress {
+  vertical-align: baseline;
+}
+
+/**
+ * Remove the default vertical scrollbar in IE 10+.
+ */
+textarea {
+  overflow: auto;
+}
+
+/**
+ * 1. Add the correct box sizing in IE 10.
+ * 2. Remove the padding in IE 10.
+ */
+[type=checkbox],
+[type=radio] {
+  box-sizing: border-box; /* 1 */
+  padding: 0; /* 2 */
+}
+
+/**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+[type=number]::-webkit-inner-spin-button,
+[type=number]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+ * 1. Correct the odd appearance in Chrome and Safari.
+ * 2. Correct the outline style in Safari.
+ */
+/**
+ * Remove the inner padding in Chrome and Safari on macOS.
+ */
+[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Change font properties to `inherit` in Safari.
+ */
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/* Interactive
+   ========================================================================== */
+/*
+ * Add the correct display in Edge, IE 10+, and Firefox.
+ */
+details {
+  display: block;
+}
+
+/*
+ * Add the correct display in all browsers.
+ */
+summary {
+  display: list-item;
+}
+
+/* Misc
+   ========================================================================== */
+/**
+ * Add the correct display in IE 10+.
+ */
+template {
+  display: none;
+}
+
+/**
+ * Add the correct display in IE 10.
+ */
+[hidden] {
+  display: none;
+}
+
+.btn {
+  background-color: #7c5bff;
+  padding: 0.44rem 0.88rem;
+  color: #fff;
+  border: 1px solid transparent;
+  border-radius: 0.35rem;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  margin-bottom: 2.44rem;
+}
+.btn:hover {
+  background-color: #fff;
+  color: #7c5bff;
+  border: 1px solid #7c5bff;
+}
+
+.icon {
+  height: 2.125rem;
+  width: 2.125rem;
+  background-color: #ecebff;
+  border-radius: 7px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  border-left: 1px solid #c9c7ff;
+  text-align: center;
+  flex: 1;
+  padding: 0 2rem;
+}
+.card:first-child {
+  border-left: none;
+}
+
+.title-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 3rem 0;
+}
+.title-wrapper h3 {
+  margin: 0;
+  padding: 0;
+}
+
+.credits {
+  font-size: 1.5rem;
+  font-style: normal;
+  font-weight: 500;
+  color: #000;
+  margin: 0 0 1.19rem 0;
+}
+
+.price {
+  font-size: 4rem;
+  font-style: normal;
+  font-weight: 700;
+  color: #7c5bff;
+  margin: 0 0 1.19rem 0;
+}
+
+.tagline {
+  margin: auto;
+  color: #6f6c90;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  margin: 0 0 1.69rem 0;
+}
+
+.list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+.list li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0rem;
+  justify-content: start;
+  padding: 0;
+  margin: 0;
+}
+.list li > p {
+  color: #6f6c90;
+  margin: 5px;
+}
+.list > li::before {
+  content: "";
+  display: inline-block;
+  width: 1.30781rem;
+  height: 1.30781rem;
+  margin-right: 0.75rem;
+  background-image: url("../../assets/check-icon.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.list .list-imp-text {
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 700;
+  color: #101828;
+}
+
+.sidebar {
+  background-color: #e2eeee;
+  width: 7rem;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.sidebar .upper-sidebar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.3rem;
+  margin-top: 6rem;
+  padding: 0;
+  list-style-type: none;
+}
+.sidebar .upper-sidebar li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 3.875rem;
+  height: 2.4375rem;
+  padding: 0.125rem 0.375rem 0.125rem 0.3125rem;
+  transition: all 0.2s ease-in-out;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+.sidebar .upper-sidebar li:hover {
+  border: 1px solid #7c5bff;
+  background: #ebe9ff;
+}
+.sidebar .upper-sidebar li:hover svg,
+.sidebar .upper-sidebar li:hover svg path {
+  fill: #7c5bff;
+}
+.sidebar .lower-sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 0;
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  padding-bottom: 2.5rem;
+}
+.sidebar .lower-sidebar li {
+  cursor: pointer;
+}
+.sidebar .lower-sidebar .glasses-icon-item {
+  position: relative;
+}
+.sidebar .lower-sidebar .glasses-icon-item :last-child {
+  position: absolute;
+  top: 27%;
+  left: 18%;
+}
+.sidebar .lower-sidebar li:hover {
+  border: 1px solid #101828;
+  border-radius: 0.5rem;
+  background: #ebe9ff;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.container {
+  display: flex;
+}
+
+.main {
+  margin-left: 7rem;
+  padding: 0 0 4.87rem 2.06rem;
+}
+
+.section-heading {
+  color: #101828;
+  max-width: 50%;
+  font-size: 1.75rem;
+  font-style: normal;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.table {
+  max-width: 75rem;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+  list-style-type: none;
+}
+.table.table time {
+  align-self: center;
+}
+
+.table-row-1 {
+  grid-area: 1/1/2/7;
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.table-row-2 {
+  grid-area: 2/1/3/7;
+}
+
+.table-row-3 {
+  grid-area: 3/1/4/7;
+}
+
+.table-row-4 {
+  grid-area: 4/1/5/7;
+}
+
+.table-row {
+  display: contents;
+  text-align: start;
+}
+
+.icon-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.62rem;
+  justify-content: start;
+}
+
+.avatar-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.38rem;
+  justify-content: start;
+}
+
+.invoice-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  justify-content: start;
+}
+
+.price-section {
+  border: 1px solid #c9c7ff;
+  padding: 1.62rem 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  margin-bottom: 3.75rem;
+}/*# sourceMappingURL=style.css.map */
