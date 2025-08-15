@@ -298,19 +298,19 @@ template {
 }
 
 .btn {
-  background-color: #7c5bff;
-  padding: 0.44rem 0.88rem;
-  color: #fff;
-  border: 1px solid transparent;
-  border-radius: 0.35rem;
-  transition: all 0.2s ease-in-out;
-  cursor: pointer;
-  margin-bottom: 2.44rem;
-}
-.btn:hover {
   background-color: #fff;
   color: #7c5bff;
   border: 1px solid #7c5bff;
+  transition: all 0.2s ease-in-out;
+  border-radius: 0.35rem;
+  padding: 0.44rem 0.88rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+.btn:hover {
+  background-color: #7c5bff;
+  color: #fff;
+  border: 1px solid transparent;
 }
 
 .icon {
@@ -350,7 +350,6 @@ template {
   font-style: normal;
   font-weight: 500;
   color: #000;
-  margin: 0 0 1.19rem 0;
 }
 
 .price {
@@ -367,7 +366,7 @@ template {
   font-size: 1rem;
   font-style: normal;
   font-weight: 400;
-  margin: 0 0 1.69rem 0;
+  margin-bottom: 1rem;
 }
 
 .list {
@@ -382,21 +381,20 @@ template {
   align-items: center;
   gap: 0rem;
   justify-content: start;
-  padding: 0;
   margin: 0;
 }
-.list li > p {
+.list li p {
   color: #6f6c90;
   margin: 5px;
 }
-.list > li::before {
+.list li::before {
   content: "";
   display: inline-block;
-  width: 1.30781rem;
-  height: 1.30781rem;
+  width: 1.3rem;
+  height: 1.3rem;
   margin-right: 0.75rem;
-  background-image: url("../../assets/check-icon.svg");
-  background-size: cover;
+  background-image: url("../assets/Checkicon.svg");
+  background-size: contain;
   background-repeat: no-repeat;
   overflow: hidden;
 }

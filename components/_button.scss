@@ -1,18 +1,17 @@
-// @use "../abstract/variables" as*;
 @use "../abstract/variables" as *;
 
 .btn {
-  background-color: $primary;
-  padding: $btn-padding-y $btn-padding-x;
-  color: $white;
-  border: 1px solid transparent;
-  border-radius: $btn-border-radius;
+  background-color: $white;
+  color: $primary;
+  border: 1px solid $primary;
   transition: all 0.2s ease-in-out;
+  border-radius: $btn-border-radius;
+  padding: $btn-padding-y $btn-padding-x;
   cursor: pointer;
-    margin-bottom: 2.44rem;
+  margin-bottom: 2rem;
   &:hover {
-    background-color: $white;
-    color: $primary;
-    border: 1px solid $primary;
+    background-color: $primary;
+    color: $white;
+    border: 1px solid transparent;
   }
 }

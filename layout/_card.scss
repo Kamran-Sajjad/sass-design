@@ -25,7 +25,6 @@
   font-style: normal;
   font-weight: 500;
   color: $black;
-  margin: 0 0 1.19rem 0;
 }
 
 .price {
@@ -42,7 +41,7 @@
   font-size: 1rem;
   font-style: normal;
   font-weight: 400;
-  margin: 0 0 1.69rem 0;
+  margin-bottom: 1rem;
 }
 
 .list {
@@ -53,22 +52,21 @@
   li {
     @include flex-horizontal-center;
     justify-content: start;
-    padding: 0;
     margin: 0;
-    & > p {
+     p {
       color: $primary-lighten;
       margin: 5px;
     }
   }
-  & > li::before {
+  li::before {
     content: "";
     display: inline-block;
-    width: 1.30781rem;
-    height: 1.30781rem;
+    width: 1.3rem;
+    height: 1.3rem;
     margin-right: 0.75rem;
 
-    background-image: url("../../assets/check-icon.svg");
-    background-size: cover;
+    background-image: url("../assets/Checkicon.svg");
+    background-size: contain;
     background-repeat: no-repeat;
     overflow: hidden;
   }
