@@ -502,13 +502,14 @@ body {
 }
 
 .table {
-  max-width: 75rem;
   width: 100%;
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   grid-template-rows: repeat(4, 1fr);
   grid-column-gap: 0px;
   grid-row-gap: 0px;
+  border: 1px solid #ebe9e9;
+  border-radius: 0.5rem;
   list-style-type: none;
 }
 .table.table time {
@@ -516,27 +517,36 @@ body {
 }
 
 .table-row-1 {
-  grid-area: 1/1/2/7;
+  grid-column: 1/-1;
   font-size: 0.875rem;
   font-style: normal;
+  background-color: #f9fafb;
   font-weight: 600;
 }
 
-.table-row-2 {
-  grid-area: 2/1/3/7;
-}
-
-.table-row-3 {
-  grid-area: 3/1/4/7;
-}
-
+.table-row-2,
+.table-row-3,
 .table-row-4 {
-  grid-area: 4/1/5/7;
+  grid-column: 1/-1;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
 }
 
 .table-row {
-  display: contents;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
   text-align: start;
+  border-bottom: 1px solid #e7e5e5;
+}
+.table-row {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.table-row:hover {
+  background-color: #f9fafb;
+  color: #333;
 }
 
 .icon-cell {
@@ -548,6 +558,7 @@ body {
 }
 
 .avatar-cell {
+  padding-left: 0.5rem;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -555,12 +566,20 @@ body {
   justify-content: start;
 }
 
-.invoice-cell {
+.link-cell {
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 0.25rem;
   justify-content: start;
+}
+
+.table li:last-child {
+  border-bottom: none;
+}
+
+li p:hover {
+  background-color: #f9fafb;
 }
 
 .price-section {
