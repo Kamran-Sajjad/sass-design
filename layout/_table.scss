@@ -3,11 +3,11 @@
 .parent-table {
   overflow-x: auto;
   .table {
-    width: calc(100% - 2px);
+    width: calc(100% - 2px - 4rem);
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     grid-template-rows: repeat(4, 1fr);
-    grid-column-gap: 100px;
+    grid-column-gap: 1rem;
     grid-row-gap: 0px;
     border: 1px solid #ebe9e9;
     border-radius: 0.5rem;
@@ -28,7 +28,7 @@
 
 .table-row {
   grid-column: 1/-1;
-  gap: 2rem;
+  gap: 1rem;
 }
 
 .table-row {

@@ -25,6 +25,7 @@ body {
 .icon-cell {
   @include flex-horizontal-center(0.62rem);
   justify-content: start;
+  padding-left: 0.5rem;
 }
 .avatar-cell {
   padding-left: 0.5rem;

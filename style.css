@@ -51,6 +51,7 @@ body {
   align-items: center;
   gap: 0.62rem;
   justify-content: start;
+  padding-left: 0.5rem;
 }
 
 .avatar-cell {
@@ -229,20 +230,20 @@ body {
 
 .main {
   margin-left: 7rem;
-  padding: 0 0 4.87rem 2.06rem;
+  padding: 0 0 4.87rem 2rem;
   padding-right: 2rem;
-  width: 100%;
+  width: calc(100% - 7rem - 4rem);
 }
 
 .parent-table {
   overflow-x: auto;
 }
 .parent-table .table {
-  width: calc(100% - 2px);
+  width: calc(100% - 2px - 4rem);
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   grid-template-rows: repeat(4, 1fr);
-  grid-column-gap: 100px;
+  grid-column-gap: 1rem;
   grid-row-gap: 0px;
   border: 1px solid #ebe9e9;
   border-radius: 0.5rem;
@@ -262,7 +263,7 @@ body {
 
 .table-row {
   grid-column: 1/-1;
-  gap: 2rem;
+  gap: 1rem;
 }
 
 .table-row {
