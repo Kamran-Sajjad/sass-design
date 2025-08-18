@@ -1,9 +1,7 @@
 @use "../abstract/variables" as *;
 @use "../abstract/mixin" as *;
 
-body {
-  font-family: "Roboto", sans-serif;
-}
+
 .container{
 display: flex;
 }
@@ -12,12 +10,4 @@ display: flex;
   padding: 0 0 4.87rem 2.06rem;
   padding-right: 2rem;
   width: 100%;
-}
-
-.section-heading {
-  color: $secondary;
-  font-size: 1.75rem;
-  font-style: normal;
-  font-weight: 700;
-  margin-bottom: 1.5rem;
 }

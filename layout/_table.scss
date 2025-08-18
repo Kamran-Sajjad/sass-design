@@ -1,22 +1,21 @@
-
-
-
 @use "../abstract/variables" as *;
 @use "../abstract/mixin" as *;
-
-.table {
-  width: 100%;
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  grid-template-rows: repeat(4, 1fr);
-  grid-column-gap: 100px;
-  grid-row-gap: 0px;
-  border: 1px solid #ebe9e9;
-  border-radius: 0.5rem;
+.parent-table {
   overflow-x: auto;
-  list-style-type: none;
-  &.table time {
-    align-self: center;
+  .table {
+    width: calc(100% - 2px);
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    grid-column-gap: 100px;
+    grid-row-gap: 0px;
+    border: 1px solid #ebe9e9;
+    border-radius: 0.5rem;
+    min-width:800px;
+    list-style-type: none;
+    &.table time {
+      align-self: center;
+    }
   }
 }
 
@@ -27,24 +26,16 @@
   font-weight: 600;
 }
 
-
 .table-row {
-  grid-column:1/-1;
+  grid-column: 1/-1;
+  gap: 2rem;
+}
 
-}
-ul{
-  margin: 0;
-  padding: 0;
-  
-  li:last-child{
-  border-bottom: none;
-}
-}
 
 .table-row {
   display: grid;
   grid-auto-columns: auto;
-  grid-template-columns: repeat(6,1fr);
+  grid-template-columns: repeat(6, 1fr);
   text-align: start;
   border-bottom: 1px solid #e7e5e5;
 
@@ -53,37 +44,3 @@ ul{
     color: #333;
   }
 }
-
-
-
-
-
-
-
-.icon-cell {
-  @include flex-horizontal-center(0.62rem);
-  justify-content: start;
-}
-.avatar-cell {
-  padding-left: 0.5rem;
-  @include flex-horizontal-center(0.38rem);
-  justify-content: start;
-  img{
-    border-radius: 50%
-  }
-}
-.link-cell {
-  @include flex-horizontal-center(0.25rem);
-  justify-content: start;
-  a {
-     text-decoration: none;
-  }
-}
-
-
-
-
-
-
-
-

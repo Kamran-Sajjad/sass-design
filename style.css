@@ -25,6 +25,57 @@
   align-items: center;
 }
 
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.section-heading {
+  color: #101828;
+  font-size: 1.75rem;
+  font-style: normal;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+ul li:last-child {
+  border-bottom: none;
+}
+
+.icon-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.62rem;
+  justify-content: start;
+}
+
+.avatar-cell {
+  padding-left: 0.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.38rem;
+  justify-content: start;
+}
+.avatar-cell img {
+  border-radius: 50%;
+}
+
+.link-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  justify-content: start;
+}
+.link-cell a {
+  text-decoration: none;
+}
+
 .card {
   border-left: 1px solid #c9c7ff;
   text-align: center;
@@ -172,10 +223,6 @@
   background: #ebe9ff;
 }
 
-body {
-  font-family: "Roboto", sans-serif;
-}
-
 .container {
   display: flex;
 }
@@ -187,16 +234,11 @@ body {
   width: 100%;
 }
 
-.section-heading {
-  color: #101828;
-  font-size: 1.75rem;
-  font-style: normal;
-  font-weight: 700;
-  margin-bottom: 1.5rem;
+.parent-table {
+  overflow-x: auto;
 }
-
-.table {
-  width: 100%;
+.parent-table .table {
+  width: calc(100% - 2px);
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   grid-template-rows: repeat(4, 1fr);
@@ -204,10 +246,10 @@ body {
   grid-row-gap: 0px;
   border: 1px solid #ebe9e9;
   border-radius: 0.5rem;
-  overflow-x: auto;
+  min-width: 800px;
   list-style-type: none;
 }
-.table.table time {
+.parent-table .table.table time {
   align-self: center;
 }
 
@@ -220,14 +262,7 @@ body {
 
 .table-row {
   grid-column: 1/-1;
-}
-
-ul {
-  margin: 0;
-  padding: 0;
-}
-ul li:last-child {
-  border-bottom: none;
+  gap: 2rem;
 }
 
 .table-row {
@@ -240,37 +275,6 @@ ul li:last-child {
 .table-row:hover {
   background-color: #f9fafb;
   color: #333;
-}
-
-.icon-cell {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 0.62rem;
-  justify-content: start;
-}
-
-.avatar-cell {
-  padding-left: 0.5rem;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 0.38rem;
-  justify-content: start;
-}
-.avatar-cell img {
-  border-radius: 50%;
-}
-
-.link-cell {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 0.25rem;
-  justify-content: start;
-}
-.link-cell a {
-  text-decoration: none;
 }
 
 .price-section {
