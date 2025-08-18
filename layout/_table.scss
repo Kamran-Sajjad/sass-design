@@ -11,7 +11,7 @@
     grid-row-gap: 0px;
     border: 1px solid #ebe9e9;
     border-radius: 0.5rem;
-    min-width:800px;
+    min-width: 800px;
     list-style-type: none;
     &.table time {
       align-self: center;
@@ -30,7 +30,6 @@
   grid-column: 1/-1;
   gap: 2rem;
 }
-
 
 .table-row {
   display: grid;

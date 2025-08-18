@@ -2,13 +2,6 @@
 // @import 'abstract/mixins';
 // @import 'layout/sidebar'
 
-
-
-
-
-
-
-
 @use "./abstract/variables" as *;
 @use "./abstract/mixin" as *;
 
@@ -20,10 +13,8 @@
 @use "./components/icon" as *;
 @use "./components/common" as *;
 
-
 @use "./layout/card" as *;
 @use "./layout/sidebar" as *;
 @use "./layout/main" as *;
 @use "./layout/table" as *;
 @use "./layout/price-section" as *;
-
