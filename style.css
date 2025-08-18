@@ -464,6 +464,7 @@ template {
 }
 .sidebar .lower-sidebar li {
   cursor: pointer;
+  transition: all 0.2s ease-in-out;
 }
 .sidebar .lower-sidebar .glasses-icon-item {
   position: relative;
@@ -474,7 +475,7 @@ template {
   left: 18%;
 }
 .sidebar .lower-sidebar li:hover {
-  border: 1px solid #101828;
+  transform: scale(1.2);
   border-radius: 0.5rem;
   background: #ebe9ff;
 }
@@ -572,6 +573,9 @@ ul {
   align-items: center;
   gap: 0.25rem;
   justify-content: start;
+}
+.link-cell a {
+  text-decoration: none;
 }
 
 .table li:last-child {

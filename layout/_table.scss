@@ -50,6 +50,7 @@ ul{
     transition: background-color 0.2s ease, color 0.2s ease;
   }
 
+ 
   &:hover {
     background-color: #f9fafb;
     color: #333;
@@ -71,6 +72,9 @@ ul{
 .link-cell {
   @include flex-horizontal-center(0.25rem);
   justify-content: start;
+  a {
+     text-decoration: none;
+  }
 }
 .table li:last-child{
   border-bottom: none;

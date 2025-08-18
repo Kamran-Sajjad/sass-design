@@ -10,8 +10,6 @@
   position: fixed;
   display: flex;
   flex-direction: column;
-  // gap: 2rem;
-  // border: 1px solid black;
   justify-content: space-between;
   .upper-sidebar {
     @include flex-horizontal-center;
@@ -47,6 +45,7 @@
     padding-bottom: 2.5rem;
     li {
       cursor: pointer;
+          transition: all 0.2s ease-in-out;
     }
     .glasses-icon-item {
       position: relative;
@@ -57,7 +56,7 @@
       }
     }
     li:hover {
-    border: 1px solid $secondary;
+    transform: scale(1.2);
     border-radius: 0.5rem;
     background: $sidebar-icon-bg;
   
