@@ -41,7 +41,7 @@ body {
   margin: 0;
   padding: 0;
 }
-.table li:last-child {
+.table .last-row {
   border-bottom: none;
 }
 
