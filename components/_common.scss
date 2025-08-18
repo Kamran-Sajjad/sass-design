@@ -1,0 +1,44 @@
+@use "../abstract/variables" as *;
+@use "../abstract/mixin" as *;
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.section-heading {
+  color: $secondary;
+  font-size: 1.75rem;
+  font-style: normal;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.table {
+  margin: 0;
+  padding: 0;
+
+  .last-row {
+    border-bottom: none;
+  }
+}
+
+.icon-cell {
+  @include flex-horizontal-center(0.62rem);
+  justify-content: start;
+  padding-left: 0.5rem;
+}
+.avatar-cell {
+  padding-left: 0.5rem;
+  @include flex-horizontal-center(0.38rem);
+  justify-content: start;
+  img {
+    border-radius: 50%;
+  }
+}
+.link-cell {
+  @include flex-horizontal-center(0.25rem);
+  justify-content: start;
+  a {
+    text-decoration: none;
+  }
+}

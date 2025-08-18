@@ -1,0 +1,13 @@
+@use "../abstract/variables" as *;
+@use "../abstract/mixin" as *;
+
+
+.container{
+display: flex;
+}
+.main {
+  margin-left: $sidebar-width;
+  padding: 0 0 4.87rem 2rem;
+  padding-right: 2rem;
+  width: calc(100% - $sidebar-width - 4rem);
+}

@@ -1,0 +1,289 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+.btn {
+  background-color: #fff;
+  color: #7c5bff;
+  border: 1px solid #7c5bff;
+  transition: all 0.2s ease-in-out;
+  border-radius: 0.35rem;
+  padding: 0.44rem 0.88rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+.btn:hover {
+  background-color: #7c5bff;
+  color: #fff;
+  border: 1px solid transparent;
+}
+
+.icon {
+  height: 2.125rem;
+  width: 2.125rem;
+  background-color: #ecebff;
+  border-radius: 7px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.section-heading {
+  color: #101828;
+  font-size: 1.75rem;
+  font-style: normal;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.table {
+  margin: 0;
+  padding: 0;
+}
+.table .last-row {
+  border-bottom: none;
+}
+
+.icon-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.62rem;
+  justify-content: start;
+  padding-left: 0.5rem;
+}
+
+.avatar-cell {
+  padding-left: 0.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.38rem;
+  justify-content: start;
+}
+.avatar-cell img {
+  border-radius: 50%;
+}
+
+.link-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  justify-content: start;
+}
+.link-cell a {
+  text-decoration: none;
+}
+
+.card {
+  border-left: 1px solid #c9c7ff;
+  text-align: center;
+  flex: 1;
+  padding: 0 2rem;
+}
+.card:first-child {
+  border-left: none;
+}
+.card .title-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 3rem 0;
+}
+.card .title-wrapper h3 {
+  margin: 0;
+  padding: 0;
+}
+.card .credits {
+  font-size: 1.5rem;
+  font-style: normal;
+  font-weight: 500;
+  color: #000;
+}
+.card .price {
+  font-size: 4rem;
+  font-style: normal;
+  font-weight: 700;
+  color: #7c5bff;
+  margin: 0 0 1.19rem 0;
+}
+.card .tagline {
+  margin: auto;
+  color: #6f6c90;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.card-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+.card-list li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0rem;
+  justify-content: start;
+  margin: 0;
+}
+.card-list li p {
+  color: #6f6c90;
+  margin: 5px;
+}
+.card-list li::before {
+  content: "";
+  display: inline-block;
+  width: 1.3rem;
+  height: 1.3rem;
+  margin-right: 0.75rem;
+  background-image: url("../assets/Checkicon.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.card-list .card-list-imp-text {
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 700;
+  color: #101828;
+}
+
+.sidebar {
+  background-color: #e2eeee;
+  width: 7rem;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.upper-sidebar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.3rem;
+  margin-top: 6rem;
+  padding: 0;
+  list-style-type: none;
+}
+.upper-sidebar li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 3.875rem;
+  height: 2.4375rem;
+  padding: 0.125rem 0.375rem 0.125rem 0.3125rem;
+  transition: all 0.2s ease-in-out;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+.upper-sidebar li:hover {
+  border: 1px solid #7c5bff;
+  background: #ebe9ff;
+}
+.upper-sidebar li:hover svg,
+.upper-sidebar li:hover svg path {
+  fill: #7c5bff;
+}
+
+.lower-sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 0;
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  padding-bottom: 2.5rem;
+}
+.lower-sidebar li {
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+.lower-sidebar li:hover {
+  transform: scale(1.2);
+  border-radius: 0.5rem;
+  background: #ebe9ff;
+}
+
+.container {
+  display: flex;
+}
+
+.main {
+  margin-left: 7rem;
+  padding: 0 0 4.87rem 2rem;
+  padding-right: 2rem;
+  width: calc(100% - 7rem - 4rem);
+}
+
+.parent-table {
+  overflow-x: auto;
+}
+.parent-table .table {
+  width: calc(100% - 2px - 4rem);
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  grid-column-gap: 1rem;
+  grid-row-gap: 0px;
+  border: 1px solid #ebe9e9;
+  border-radius: 0.5rem;
+  min-width: 800px;
+  list-style-type: none;
+}
+.parent-table .table.table time {
+  align-self: center;
+}
+
+.header-row {
+  font-size: 0.875rem;
+  font-style: normal;
+  background-color: #f9fafb;
+  font-weight: 600;
+}
+
+.table-row {
+  grid-column: 1/-1;
+  gap: 1rem;
+}
+
+.table-row {
+  display: grid;
+  grid-auto-columns: auto;
+  grid-template-columns: repeat(6, 1fr);
+  text-align: start;
+  border-bottom: 1px solid #e7e5e5;
+}
+.table-row:hover {
+  background-color: #f9fafb;
+  color: #333;
+}
+
+.price-section {
+  border: 1px solid #c9c7ff;
+  padding: 1.62rem 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  margin-bottom: 3.75rem;
+}/*# sourceMappingURL=style.css.map */

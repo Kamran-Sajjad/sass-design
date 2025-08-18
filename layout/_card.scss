@@ -1,0 +1,79 @@
+@use "../abstract/mixin" as *;
+@use "../abstract/variables" as *;
+
+.card {
+  border-left: 1px solid $price-section-border-color;
+  text-align: center;
+  flex: 1;
+  &:first-child {
+    border-left: none;
+  }
+  padding: 0 2rem;
+
+  .title-wrapper {
+    @include flex-horizontal-center(1rem);
+    margin: 0 0 3rem 0;
+    h3 {
+      margin: 0;
+      padding: 0;
+    }
+  }
+
+  .credits {
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 500;
+    color: $black;
+  }
+
+  .price {
+    font-size: 4rem;
+    font-style: normal;
+    font-weight: 700;
+    color: $primary;
+    margin: 0 0 1.19rem 0;
+  }
+
+  .tagline {
+    margin: auto;
+    color: $primary-lighten;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+    margin-bottom: 1rem;
+  }
+}
+
+.card-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  li {
+    @include flex-horizontal-center;
+    justify-content: start;
+    margin: 0;
+    p {
+      color: $primary-lighten;
+      margin: 5px;
+    }
+    &::before {
+      content: "";
+      display: inline-block;
+      width: 1.3rem;
+      height: 1.3rem;
+      margin-right: 0.75rem;
+      background-image: url("../assets/Checkicon.svg");
+      background-size: contain;
+      background-repeat: no-repeat;
+      overflow: hidden;
+    }
+  }
+
+  .card-list-imp-text {
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 700;
+    color: $secondary;
+  }
+}
