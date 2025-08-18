@@ -37,11 +37,11 @@ body {
   margin-bottom: 1.5rem;
 }
 
-ul {
+.table {
   margin: 0;
   padding: 0;
 }
-ul li:last-child {
+.table li:last-child {
   border-bottom: none;
 }
 
